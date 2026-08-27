@@ -5,6 +5,10 @@ import gsap from "gsap"
 
 import { ScrollTrigger } from "gsap/all"
 import ShowCase from "./components/ShowCase"
+import Features from "./components/Features"
+import Performance from "./components/Performance"
+import Higlights from "./components/Higlights"
+import Footer from "./components/Footer"
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -15,6 +19,10 @@ const App = () => {
       <Hero />
       <ProductViewer/>
       <ShowCase/>
+      <Performance />
+      <Features/>
+      <Higlights/>
+      <Footer />
     </main>
   )
 }
