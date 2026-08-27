@@ -4,7 +4,7 @@ import { navLinks } from '../constants'
 const NavBar = () => {
   return (
     <header>
-        <nav>
+        <nav className='px-[20px]'>
             <img src='/logo.svg' />
             <ul>
             {navLinks.map(({label})=>(
