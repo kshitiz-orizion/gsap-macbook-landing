@@ -13,12 +13,13 @@ import { useGLTF, useVideoTexture } from '@react-three/drei'
 import useMacBookStore from '../../store'
 import { noChangeParts } from '../../constants';
 import * as THREE from 'three';
+import { getVideoTexture } from '../../utils/getVideoTexture';
 
 export default function MacModel(props) {
   const { nodes, materials, scene } = useGLTF('/models/macbook-transformed.glb')
   const { color, texture } = useMacBookStore();
 
-  const screen = useVideoTexture(texture)
+  const screen = getVideoTexture(texture)
   useEffect(() => {
     scene.traverse((child) => {
       if (child.isMesh) {
